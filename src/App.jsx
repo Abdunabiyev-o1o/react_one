@@ -54,7 +54,7 @@ export default function App() {
       </button>
       
       <button className="bg-white/5 hover:bg-white/10 text-white font-semibold px-12 py-4 rounded-full border border-gray-500 backdrop-blur-sm transition-all w-full sm:w-auto">
-        Get In Touch
+        Learn more 
       </button>
     </div>
 
